@@ -1897,6 +1897,7 @@ payload:
   - DOMAIN-SUFFIX,+.123haiwai.com
   - DOMAIN-SUFFIX,+.123hao.com
   - DOMAIN-SUFFIX,+.123huaiyun.com
+  - DOMAIN-SUFFIX,+.123juzi.com
   - DOMAIN-SUFFIX,+.123kanfang.com
   - DOMAIN-SUFFIX,+.123langlang.com
   - DOMAIN-SUFFIX,+.123meiyan.com
@@ -36355,7 +36356,6 @@ payload:
   - DOMAIN-SUFFIX,+.gitcafe.ink
   - DOMAIN-SUFFIX,+.gitclone.com
   - DOMAIN-SUFFIX,+.gitcode.host
-  - DOMAIN-SUFFIX,+.giteeusercontent.com
   - DOMAIN-SUFFIX,+.githang.com
   - DOMAIN-SUFFIX,+.githubim.com
   - DOMAIN-SUFFIX,+.githubshare.com
@@ -91964,7 +91964,6 @@ payload:
   - DOMAIN-SUFFIX,+.wordsunny.com
   - DOMAIN-SUFFIX,+.workbenchapi.com
   - DOMAIN-SUFFIX,+.workbuddy.ai
-  - DOMAIN-SUFFIX,+.workbuddy.host
   - DOMAIN-SUFFIX,+.workbuddy.link
   - DOMAIN-SUFFIX,+.workchat.com
   - DOMAIN-SUFFIX,+.workec.com
@@ -106517,8 +106516,6 @@ payload:
   - DOMAIN-SUFFIX,123912.com
   - DOMAIN-SUFFIX,123952.com
   - DOMAIN-SUFFIX,123957.com
-  - DOMAIN-SUFFIX,123juzi.com
-  - DOMAIN-SUFFIX,123juzi.net
   - DOMAIN-SUFFIX,123pan.com
   - DOMAIN-SUFFIX,123panpay.com
   - DOMAIN-SUFFIX,123u.com
@@ -107311,6 +107308,8 @@ payload:
   - DOMAIN-SUFFIX,chaoxingv.com
   - DOMAIN-SUFFIX,chashebao.com
   - DOMAIN-SUFFIX,chat.top
+  - DOMAIN-SUFFIX,chatterfly.tencent.com
+  - DOMAIN-SUFFIX,chatterflycdn.com
   - DOMAIN-SUFFIX,chaz.fun
   - DOMAIN-SUFFIX,chazhengla.com
   - DOMAIN-SUFFIX,chazidian.com
@@ -108144,6 +108143,7 @@ payload:
   - DOMAIN-SUFFIX,gitcode.net
   - DOMAIN-SUFFIX,gitee.com
   - DOMAIN-SUFFIX,gitee.io
+  - DOMAIN-SUFFIX,giteeusercontent.com
   - DOMAIN-SUFFIX,gitv.tv
   - DOMAIN-SUFFIX,gk100.com
   - DOMAIN-SUFFIX,globalsign.com
@@ -110526,6 +110526,7 @@ payload:
   - DOMAIN-SUFFIX,wonnder.com
   - DOMAIN-SUFFIX,wooyun.org
   - DOMAIN-SUFFIX,woozooo.com
+  - DOMAIN-SUFFIX,workbuddy.host
   - DOMAIN-SUFFIX,worktile.com
   - DOMAIN-SUFFIX,wosaimg.com
   - DOMAIN-SUFFIX,woshipm.com
