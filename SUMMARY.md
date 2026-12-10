@@ -1,13 +1,13 @@
 # Build Summary
 
-Last built: 2026-12-09 14:57 UTC+08:00 (UTC+8)
+Last built: 2026-12-10 18:38 UTC+08:00 (UTC+8)
 
 | Category | Action | Total | Suffix | Full | Keyword | Regexp Dropped |
 |---|---|---|---|---|---|---|
 | china_direct | DIRECT | 111128 | 110711 | 417 | 0 | 7 |
 | google_cn | DIRECT | 112 | 0 | 112 | 0 | 0 |
 | apple_cn | DIRECT | 165 | 0 | 165 | 0 | 0 |
-| global_proxy | PROXY | 23510 | 23411 | 99 | 0 | 151 |
+| global_proxy | PROXY | 23512 | 23411 | 101 | 0 | 151 |
 | google | PROXY | 690 | 684 | 1 | 5 | 0 |
 | github | PROXY | 31 | 30 | 0 | 1 | 0 |
 | netflix | PROXY | 36 | 30 | 2 | 4 | 0 |

@@ -72489,6 +72489,8 @@ payload:
   - DOMAIN-SUFFIX,+.qwe1e.com
   - DOMAIN-SUFFIX,+.qweapi.com
   - DOMAIN-SUFFIX,+.qwebapp.com
+  - DOMAIN-SUFFIX,+.qwen.ai
+  - DOMAIN-SUFFIX,+.qwenlm.ai
   - DOMAIN-SUFFIX,+.qwerdns.com
   - DOMAIN-SUFFIX,+.qwerhost.com
   - DOMAIN-SUFFIX,+.qwfync.com
@@ -109718,8 +109720,6 @@ payload:
   - DOMAIN-SUFFIX,qweather.com
   - DOMAIN-SUFFIX,qweather.net
   - DOMAIN-SUFFIX,qweatherapi.com
-  - DOMAIN-SUFFIX,qwen.ai
-  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qyer.com
   - DOMAIN-SUFFIX,qyerstatic.com
   - DOMAIN-SUFFIX,qzhuye.com
